@@ -5,7 +5,7 @@
 [![UI Toolkit](https://img.shields.io/badge/UI-Jetpack%20Compose%20%7C%20Material%203-4285F4.svg?logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Min SDK](https://img.shields.io/badge/Min%20SDK-24%20(Android%207.0)-informational.svg)](https://developer.android.com)
 [![Target SDK](https://img.shields.io/badge/Target%20SDK-35%20(Android%2015)-blue.svg)](https://developer.android.com)
-[![License](https://img.shields.io/badge/License-Proprietary%20%2F%20PNBA-lightgrey.svg)](#-license--attribution)
+[![License](https://img.shields.io/badge/License-Proprietary%20%2F%20PNBA-lightgrey.svg)](LICENSE)
 [![Latest Release](https://img.shields.io/github/v/release/onilana/Chipao-Avei-Loubvii?color=success&logo=github)](https://github.com/onilana/Chipao-Avei-Loubvii/releases/latest)
 
 > The official digital hymnal companion for the **Poumai Naga Baptist Association (PNBA)**, designed for church worship services, choir rehearsals, family devotions, and personal Bible study.
@@ -86,4 +86,4 @@ This public repository hosts official APK releases, [`version.json`](version.jso
 ## 📄 License & Attribution
 
 Hymn texts, Solfa arrangements, and translations are copyright © **Poumai Naga Baptist Association (PNBA)**.  
-Application software and digital infrastructure maintained by Onisimus Lana. All rights reserved.
+Application software and digital infrastructure maintained by Onisimus Lanamai. All rights reserved.
